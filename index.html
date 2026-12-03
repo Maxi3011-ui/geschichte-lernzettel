@@ -7,35 +7,61 @@
   <title>LÖSUNGEN</title>
   <style>
     :root{color-scheme:light;--ink:#172b2b;--paper:#f5f0e7;--panel:#fffdf8;--line:#d8d0c3;--accent:#1e6965;--answer:#98711e}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
     body{min-height:100vh;margin:0;padding:max(16px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.5;overflow-wrap:anywhere}
     main{width:min(100%,760px);margin:0 auto}
     h1{margin:0;padding:18px 8px 26px;font-size:clamp(2.15rem,10vw,4.5rem);line-height:1.05;letter-spacing:.035em;text-align:center}
-    .task-list{display:grid;gap:16px}
-    .task{min-width:0;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;scroll-margin-top:12px}
+    .task-list{display:grid;gap:16px}.task{min-width:0;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;scroll-margin-top:12px}
     .task h2{margin:0 0 14px;color:var(--accent);font-size:1.3rem;line-height:1.25}
-    .step{margin:14px 0}
-    .step-label{display:block;margin-bottom:4px;color:#53615e;font-size:.82rem;font-weight:700}
-    .math-line{max-width:100%;padding:8px 10px;overflow-x:auto;border-radius:7px;background:#f4f1e9;font-family:"Times New Roman",Georgia,serif;font-size:1.15rem;line-height:1.55;white-space:nowrap;-webkit-overflow-scrolling:touch}
-    .fraction{display:inline-grid;grid-template-rows:auto auto;min-width:1.4em;margin:0 .12em;vertical-align:middle;text-align:center;line-height:1.15}
-    .fraction>span:first-child{padding:0 .15em .08em;border-bottom:1px solid currentColor}
-    .fraction>span:last-child{padding:.08em .15em 0}
-    .result{margin-top:16px;padding:12px;border-left:3px solid var(--answer);background:#fffbef;font-weight:700}
-    @media(max-width:260px){
-      body{padding:max(10px,env(safe-area-inset-top)) 9px max(12px,env(safe-area-inset-bottom))}
-      h1{padding:12px 2px 18px;font-size:clamp(1.75rem,13vw,2.4rem)}
-      .task-list{gap:10px}.task{padding:12px 10px;border-radius:9px}
-      .task h2{margin-bottom:10px;font-size:1.12rem}.step{margin:11px 0}
-      .math-line{padding:7px 8px;font-size:1.04rem}.result{padding:10px}
-    }
+    .step{margin:14px 0}.step-label{display:block;margin-bottom:4px;color:#53615e;font-size:.82rem;font-weight:700}
+    .math-line{max-width:100%;padding:8px 10px;overflow-x:auto;border-radius:7px;background:#f4f1e9;font-family:"Times New Roman",Georgia,serif;font-size:1.12rem;line-height:1.6;-webkit-overflow-scrolling:touch}
+    .math-line.nowrap{white-space:nowrap}.fraction{display:inline-grid;grid-template-rows:auto auto;min-width:1.3em;margin:0 .12em;vertical-align:middle;text-align:center;line-height:1.12}.fraction>span:first-child{padding:0 .15em .08em;border-bottom:1px solid currentColor}.fraction>span:last-child{padding:.08em .15em 0}
+    .result{margin-top:14px;padding:11px 12px;border-left:3px solid var(--answer);background:#fffbef;font-weight:700}
+    .note{font-size:.92rem;color:#53615e}
+    @media(max-width:260px){body{padding:max(10px,env(safe-area-inset-top)) 9px max(12px,env(safe-area-inset-bottom))}h1{padding:12px 2px 18px;font-size:clamp(1.75rem,13vw,2.4rem)}.task-list{gap:10px}.task{padding:12px 10px;border-radius:9px}.task h2{margin-bottom:10px;font-size:1.12rem}.step{margin:11px 0}.math-line{padding:7px 8px;font-size:1.02rem}.result{padding:10px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <main>
-    <h1>LÖSUNGEN</h1>
-    <div class="task-list" id="solutions" aria-live="polite"></div>
-  </main>
+<main>
+<h1>LÖSUNGEN</h1>
+<div class="task-list" id="solutions" aria-live="polite">
+<section class="task">
+<h2>Aufgabe 1 – Graphentransformationen</h2>
+<p class="note">Aus dem abgebildeten Graphen von f lassen sich die Eckpunkte (−1|−1), (1|1), (3|1) und (3,5|0) ablesen. Die Geradenstücke zwischen diesen Punkten werden jeweils entsprechend mittransformiert.</p>
+<div class="step"><span class="step-label">a) g(x) = −0,5 · f(x + 2)</span><p>Für x + 2 wird der Graph um 2 nach links verschoben; der Faktor −0,5 spiegelt an der x-Achse und halbiert alle y-Werte.</p><div class="math-line">Punktregel: (u|v) → (u − 2|−0,5v)</div><div class="math-line"> (−1|−1) → (−3|0,5), &nbsp; (1|1) → (−1|−0,5), &nbsp; (3|1) → (1|−0,5), &nbsp; (3,5|0) → (1,5|0)</div></div>
+<div class="result">Zum Zeichnen: Punkte (−3|0,5), (−1|−0,5), (1|−0,5) und (1,5|0) in dieser Reihenfolge geradlinig verbinden.</div>
+<div class="step"><span class="step-label">b) h(x) = 2 · f(0,5 · (x + 1))</span><p>Setze u = 0,5(x + 1). Dann gilt x = 2u − 1. Die x-Koordinaten werden also mit 2 multipliziert und um 1 nach links verschoben; die y-Koordinaten werden verdoppelt.</p><div class="math-line">Punktregel: (u|v) → (2u − 1|2v)</div><div class="math-line">(−1|−1) → (−3|−2), &nbsp; (1|1) → (1|2), &nbsp; (3|1) → (5|2), &nbsp; (3,5|0) → (6|0)</div></div>
+<div class="result">Zum Zeichnen: Punkte (−3|−2), (1|2), (5|2) und (6|0) in dieser Reihenfolge geradlinig verbinden.</div>
+</section>
+<section class="task">
+<h2>Aufgabe 2 – Waagrechte Asymptote und Abstand</h2>
+<div class="step"><span class="step-label">Gegeben</span><div class="math-line nowrap">F(x) = 0,5<sup>x</sup> − 2</div></div>
+<div class="step"><span class="step-label">Waagrechte Asymptote</span><p>Für x → ∞ gilt 0,5<sup>x</sup> → 0. Daher nähert sich F(x) dem Wert −2.</p><div class="result">Waagrechte Asymptote: y = −2</div></div>
+<div class="step"><span class="step-label">Abstand kleiner als 0,01</span><p>Der Abstand zum Grenzwert ist |F(x) − (−2)| = 0,5<sup>x</sup>. Gesucht ist der Grenzwert x₀, ab dem dieser Abstand kleiner als 0,01 wird:</p><div class="math-line">0,5<sup>x</sup> = 0,01<br>2<sup>x</sup> = 100<br>x = log₂(100) = ln(100) / ln(2) ≈ 6,643856</div></div>
+<div class="result">Auf drei Nachkommastellen: x₀ ≈ 6,644. Für alle x &gt; x₀ ist der Abstand kleiner als 0,01.</div>
+</section>
+<section class="task">
+<h2>Aufgabe 3 – Funktionseigenschaften</h2>
+<div class="step"><span class="step-label">a) Nullstellen −2 und 2; nicht achsensymmetrisch zur y-Achse</span><p>Ein passender Term ist zum Beispiel:</p><div class="math-line nowrap">f(x) = (x + 2)(x − 2)(x + 1)</div><p>Die Faktoren liefern die Nullstellen −2, 2 und −1. Weil der zusätzliche Faktor (x + 1) keine gerade Funktion ergibt, ist der Term nicht y-achsensymmetrisch.</p></div>
+<div class="step"><span class="step-label">b) Punktsymmetrisch zum Ursprung; Nullstelle −1</span><p>Ein passender Term ist:</p><div class="math-line nowrap">g(x) = x(x² − 1) = x³ − x</div><p>g(−x) = −g(x), also ist g ungerade und damit punktsymmetrisch zum Ursprung. Außerdem ist g(−1) = 0.</p></div>
+<div class="step"><span class="step-label">c) Stetigkeit an der Übergangsstelle x = 3</span><div class="math-line">g(x) = 2x für x ≤ 3; &nbsp; g(x) = −0,5x + t für x &gt; 3</div><p>Für Stetigkeit müssen Funktionswert links und Grenzwert rechts bei x = 3 gleich sein:</p><div class="math-line">2 · 3 = −0,5 · 3 + t<br>6 = −1,5 + t<br>t = 7,5</div></div>
+<div class="result">Für Stetigkeit muss t = 7,5 sein.</div>
+</section>
+<section class="task">
+<h2>Aufgabe 4 – Parameter aus Graphen ablesen</h2>
+<div class="step"><span class="step-label">a) k(x) = (x + 1) / (x + b)<sup>a</sup></span><p>Die senkrechte Asymptote liegt im Graphen bei x = 1. Daher gilt −b = 1, also b = −1. Auf beiden Seiten von x = 1 geht der Graph nach +∞; der Nenner muss dort also eine gerade Potenz haben. Passend ist a = 2.</p><div class="result">Ein passender Term: k(x) = (x + 1) / (x − 1)², also a = 2 und b = −1.</div><p class="note">Begründung: Der Graph hat bei x = 1 eine Polstelle gerader Ordnung; der Zähler hat dort den Wert 2 und hebt die Polstelle nicht auf.</p></div>
+<div class="step"><span class="step-label">b) l(x) = cx + 1 − 1 / x<sup>a</sup></span><p>Für große |x| nähert sich der Graph der Geraden y = cx + 1. Aus deren Steigung liest man c = −0,5 ab. Bei x → 0⁻ steigt der Graph nach +∞, bei x → 0⁺ fällt er nach −∞. Das Vorzeichen wechselt nur bei ungeradem a. Die gezeichnete Krümmung passt zu a = 3.</p><div class="result">Ein passender Term: l(x) = −0,5x + 1 − 1/x³, also c = −0,5 und a = 3.</div></div>
+</section>
+<section class="task">
+<h2>Aufgabe 5 – Gebrochenrationale Funktion</h2>
+<div class="step"><span class="step-label">Gegeben</span><div class="math-line nowrap">f(x) = 3x² / (2x² + 8x + 8) = 3x² / [2(x + 2)²]</div></div>
+<div class="step"><span class="step-label">a) Definitionsmenge und senkrechte Asymptote</span><p>Der Nenner darf nicht 0 sein:</p><div class="math-line">2(x + 2)² = 0 ⇔ x = −2</div><p>Bei x = −2 ist der Zähler 3 · (−2)² = 12 ≠ 0, also liegt dort eine senkrechte Asymptote vor.</p><div class="result">D<sub>f</sub> = ℝ \ {−2}; senkrechte Asymptote: x = −2.</div></div>
+<div class="step"><span class="step-label">b) Nullstelle mit Vielfachheit</span><p>Der Zähler wird bei x = 0 null; der Nenner ist dort 8 und somit nicht null. Wegen des Faktors x² ist die Nullstelle doppelt.</p><div class="result">Nullstelle: x = 0, Vielfachheit 2 (Berührpunkt (0|0)).</div></div>
+<div class="step"><span class="step-label">c) Verhalten an den Rändern der Definitionsmenge</span><p>Für x → ±∞ bestimmen die höchsten Potenzen den Grenzwert:</p><div class="math-line">lim f(x) = 3/2 für x → −∞ und x → +∞</div><p>Am ausgeschlossenen Wert ist der Nenner ein Quadrat und der Zähler positiv:</p><div class="math-line">lim f(x) = +∞ für x → −2⁻ und x → −2⁺</div><div class="result">Waagrechte Asymptote: y = 3/2. An beiden Seiten von x = −2 geht f(x) gegen +∞.</div></div>
+<div class="step"><span class="step-label">d) Skizze – wichtige Merkmale</span><p>Zum Zeichnen: Zeichne die Asymptoten x = −2 und y = 1,5 gestrichelt. Links von x = −2 verläuft der Ast oberhalb von y = 1,5 und steigt gegen +∞. Rechts davon kommt der Ast von +∞, fällt bis zum doppelten Nullpunkt (0|0) und steigt danach wieder, wobei er sich y = 1,5 von unten nähert.</p><div class="math-line">f(−4) = 6; &nbsp; f(−1) = 1,5; &nbsp; f(0) = 0; &nbsp; f(2) = 0,375; &nbsp; f(4) = 2/3</div><p class="note">Die Äste liegen nie unter der x-Achse, weil f(x) = 3x² / [2(x + 2)²] ≥ 0 für alle x ∈ D<sub>f</sub>.</p></div>
+</section>
+</div>
+</main>
 </body>
 </html>
